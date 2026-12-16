@@ -15,4 +15,32 @@ TernaryGoldbach/Prelim/PNTMertens.lean is derived from the PrimeNumberTheoremAnd
 project (https://github.com/AlexKontorovich/PrimeNumberTheoremAnd), licensed under
 the Apache License 2.0.
 
-The final theorem uses Levent Alpöge’s RH and primitive Dirichlet GRH declarations from the compiled release hosted by Proofs & Reasons. The replay manifest also identifies four source files from Steve Hubbard’s goldbach-lean project, fetched at the pinned revision during replay.
+This edition ports selected Goldbach modules to Lean 4.36 and replaces the analytic
+estimates, finite verification, and source of RH and GRH. Earlier Goldbach versions
+also used Steve Hubbard's goldbach-lean project. See THIRD_PARTY for notices.
+
+OpenAI RH and primitive Dirichlet GRH for ternary Goldbach
+
+The OAI directory contains a subset of OpenAI's Lean formalization, including
+the extended Riemann hypothesis for Dedekind zeta functions. The original
+Lean source is distributed under the Apache License, Version 2.0.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/LICENSE
+
+The files here are byte-for-byte copies from Mark Vladimir Prizmic's modular
+Lean 4.36.0 port. See THIRD_PARTY/Artin-MIT.txt for his MIT license and
+LICENSE for the Apache license covering the underlying OpenAI source.
+https://github.com/markprizmic1-source/artin-lean/tree/2d3fe54851211576235cba6c82e85b45a2ba8dda/OAI
+https://github.com/markprizmic1-source/artin-lean/blob/2d3fe54851211576235cba6c82e85b45a2ba8dda/README.md
+
+Upstream file headers include additional credits to the Formal Conjectures
+Authors and Mathlib contributors. All headers and source notices are retained.
+
+The import root is OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures.
+GoldbachOpenAI.lean adapts the proved theorems to Goldbach's interfaces.
+The local package configuration selects the Goldbach adapter and explicitly
+pins the Mathlib revision resolved by the Artin port. No Hooley or Artin
+primitive-root source modules are included.
+
+LeanEval edition
+Adaptation by Elliot Glazer and Codex. The submitted sources use the Submission module prefix for project imports. The Goldbach proof files carry their original Lake autoImplicit option in source. The proof statements and the bodies of the imported proofs are unchanged.

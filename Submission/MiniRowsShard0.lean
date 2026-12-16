@@ -1,0 +1,119 @@
+-- Adapted for LeanEval by Elliot Glazer and Codex. Local modules live under Submission.
+module
+
+public import Submission.MiniRowsSource
+
+set_option autoImplicit true
+
+@[expose] public section
+
+namespace SmallGoldbach.Grid.MiniRows
+set_option maxRecDepth 10000
+set_option maxHeartbeats 0
+
+private theorem p0_0 : Covered 2097158 18874374 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "90cd9c2e35bd595e062cc6235869c323f882265c4eb350ba3e3db3bd34b0ac47c7244bcf047a8b17535961b939473ddeca7e1303f2c6"),
+      (24, gridHex% "9ebebc1730693ae37d17a1641c05bb0f8142e9caeec783638a6d44489147b42959e0ca0e88fdbf910639c91900f3344d7ff2f4f1f9f"),
+      (24, gridHex% "bb16a12007678ff3262a8c201d3b5955b6a7035e399cb3cfdd85b1852d520c1c8ca41e501836acf1151d5892b3e46b2253746c729f11"),
+      (24, gridHex% "71d3c50fc933a47e781427f28effd304a6d141eba9553ca0bdcf9403d7c7a46d8320886e1997474ba562ee1227ab9a974e0e0a0f2663"),
+      (24, gridHex% "6207db97387b5bf61fbaa9eef56f93303d42a0b4eac66fec994a1ed56c4b17e729c699f7f196daa544170ee507a97a7db5ab431a86e1"),
+      (25, gridHex% "3f8b76ea8b9f389d391e11fc8ca58c6b7c720fba586e3080b4972dc419cb8fe81462d0b2ccef55605f96057e92f27cac518ee3dbb9e35b8fb"),
+      (24, gridHex% "63c92c06fec0a0e67b1c763134458106f3392987305e85073ce9099871ba74bcf0ce5a8d2eebcd584f84b40bc6fabeeff28cb6605199"),
+      (24, gridHex% "c8189e1f2e2f3c17ee8544577ff9dfc2c1368325ca111f7e1d3d52e26c97e84785f5eda2843428ce3b701b8c5cbd6542557dff1a5701")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_8 : Covered 18874374 35651590 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "adc786ca31c700f52f481a9d4d10715debb70e3bd41385a34796b271ad74c306edee073764a2d46c92c1506e8605d77215b2d0b1a4cd"),
+      (24, gridHex% "8438fb3f1262fb29f3776f4357b20a79db76f2f7370e8da37d8da6dfef24d436c960f965f9d8a9e9b114d916030587df056538f6bc92"),
+      (24, gridHex% "4f30f3bcddaa2adb94a60bce0fecbbd64ca6569d049034d62efdf9466846b2e63e1255f711f5e66a39b43029f81abdafe6ed952ad66c"),
+      (24, gridHex% "b60a473d061e0401c11868034d2024e0a1cbf0d7d57db800fac2d6fe615ea9d6da0d1a6a7d6ca4f86d57aa1f50a92169257beea679cd"),
+      (24, gridHex% "64934ea9c22c1dfb9c6a1b5dd63627b12abff5d2c09b1ca713535db7383d0cb4fe54e7e05f1cb98d3b1e260dffc92428f1fcd606504d"),
+      (24, gridHex% "648dbe7799555438c4b1362045504d44cf21e8601aefb071be1c4b12d20071898e51b373cc5dc41a4bcd400a98df9265431c99277939"),
+      (24, gridHex% "ea92f60bb546e233a744c78d834c5ab038b0391eaae238d432132f83a4e6a80292c031949446f3a15244f7b914d1f52a983f3b77b513"),
+      (24, gridHex% "9cdac06c63759f1ed72f6e4482d703e27d316513fbf1e4d53a3f7edf43d56755fe7ffc42dc22c6ba0a64f5a7b9539299ead1fd3623c7")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_16 : Covered 35651590 52428806 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "6a5eb1d16d32597421f9b5e050883cc8b30df312690ca79944a8d319d5094f274561e10888960383d36bde175d968c85cc48faaaeff9"),
+      (24, gridHex% "da393a78f064eb733343b8226d51bc8f61d826753f21d6950f0df059e0f2e0a23f5e5b9e365d4b76ec581beb5272b8de01d0cf23157c"),
+      (24, gridHex% "b4fd8a9104e7b9b59a1a9288f33dc2b07398f0950d32621e300ac5288c216d7543c1d24c51ac804525373e5bef5695aed1e701c4baef"),
+      (24, gridHex% "e119a364a7ca4f09e5c8ad22566213fea1d2b11d6a7b1854297ea50292e9efb863c84878dcc0eb39820bfebf955632fdd100dd97f75d"),
+      (23, gridHex% "3ffc47a806a9cdff97f047f02aec6382d6918f920558c890829375a866f1f06403dfd1f9b1b2073bfa1217a442c52a5d8f17b287"),
+      (24, gridHex% "4dcc6da769bd6c0d40db0912d49629dde893fde906110cfaef5f57bb538b6eed21657deded3d9d51fd15d20b953bfd397a07d06c91e6"),
+      (24, gridHex% "769938f940d36206344610893eae5242af15136627d0e97563404eac99ea2972677fa0bf47328a762e6c6411e3313f90183ae71620ed"),
+      (25, gridHex% "2ad132f698728f4af5ccf7acc1b58b5a783dc5add1fd999eddc63fb956e4e263488252e9b70062471cabf1af273b7955996218441c753a1f3")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_24 : Covered 52428806 69206022 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "deb24ec8b83d7590389cce3c5dc78dc4d4d37404ba995d6aa8ba453549d7e58a2a8f12f58f688f1bb6cb3fbd3cdd7d8affa542fce24d"),
+      (24, gridHex% "68cbea1b394da1db45c515502ebf16fc27c03844dd7de2304085ead423c356a1db45b493063b96e4b8f1970993a68def3a33bf07f745"),
+      (24, gridHex% "e95728e9a22b475e03ef37ade8c1b0a53333da81bd4d5cfff589c29c4282bdbbb4b7dbe29ece55ffd192679b579a72ca5e02d10e5853"),
+      (24, gridHex% "7a4688e446bb775ee507a04f86090f326771e23280c33919af24e7ca50d2abb965854e5f404271fe08d5f2f409f8e676ad7955105d99"),
+      (24, gridHex% "c1a77d4222ddb69efb50de639504dc4c2e27fe856c6f1cdbeb65886ea65408b76e250663ba649f82b2a97e9f857e752f6bc0245533a2"),
+      (24, gridHex% "3aa8cdd09b03f04eaff4a3b7058837ddc0d9014a70d105b928f6614bab81e733bcdbd84998ab00a9c4f33e64e92f831761b3c67d137b"),
+      (24, gridHex% "63f3d49f09e7db3b63dfb5759e17da49bd768a927d5adf9c25ffaf3faef639ba29f1c8e3e8a5495fd3d57522b5758ad87288ddf5abb6"),
+      (24, gridHex% "fb7b6b82b35e3cc24c98a95cb63b4cf5707932532c22f03c8a72a9c9b12aed49e14a7db7f36e758e4157f33ccfd878402bef3032f182")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_32 : Covered 69206022 85983238 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "6e489e9a4c4aefbb82b5f8a39f220e023a3bf308be957cbf6d8e6bbcf834d0f2d703d71264d0bcbb112a9f5606317b44987e933040c9"),
+      (24, gridHex% "24cfd0361f8d8cb45a5eeeeda866d132e1a0ea16481de3a580148e8b2bdea0ef648c298da0d4ef71aa7d0ac8a7a0012ff3aba66300da"),
+      (24, gridHex% "ee44647e62ae3aa9334bce869c696e38497a909024cc16cd9ffda413b294d3f8116ff14a7e049581175a8c1f904046b4635d0ff2b665"),
+      (24, gridHex% "1b6ef5e691f918f0c233857a75345b808c7e233e1957a25966cc50ccaffbaa480b54fd764eedb4bbe3f316f3dd47bdc46c08922b51dc"),
+      (24, gridHex% "5a5c36495562976df22ca2f9a35657a4012f90a2f784d3c3546143045a5e50a04670aa4f452cdce8d5c270a34a1bcc0af16e9d3bb862"),
+      (24, gridHex% "3dcd4006de29b33bc279f77b98cb5825f63f2281a51bceea07d3601304864ecce59d693b2929f66b79a36eefbc6b26ec13334ddedd7e"),
+      (24, gridHex% "da750632b470c2ae866d1cc1fa5055117e668729de763fa0882ad07cc0cc72e4c2d1713e88aa5b4d00c5fd87d8dbd0df1037345e389a"),
+      (24, gridHex% "730823b28e93fc371711f3316833a4854949134042378c578e67660c9742a8a2e78bc11040427dd6a0825c8ebedd9f0b93d43552821e")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_40 : Covered 85983238 102760454 :=
+  rows_sound (w := 1048576) table basis
+    [(25, gridHex% "64672bfbe00a20560e9739284bfcaef87af8b7779fc2f81d26793181008acd6ffc41e7a74a4a0d52e7c482db38a2a135341c26fe13665b3"),
+      (24, gridHex% "5ee04afa947f2c5c84faa5eddd9713512c71690358ddc553307238d27664871d444198475dd4842e3a11a4b40ae83614d867c8099c24"),
+      (24, gridHex% "bc51e8bf9ae6e38bce23602e1cac782194529434ef09d3ce669a95012cc9a349d478bc1644cc0e1ba026877e0f7074cc7e84c99bea4d"),
+      (24, gridHex% "fc91ca4ac67fb67d6b12dcc71a9fda4ef419b7af98cd317df5b8975f07574a89add67ed65f053399c6ad9b16f2a145a314577413145b"),
+      (24, gridHex% "8c6bfe240c92ed19b4eba819e9540ab03fb38392e558cc6e3fd8102b5b1dadf424666ce915cca1520ac46c7b8289d207d201520e60bc"),
+      (24, gridHex% "32b82b83e6731dc25161d9f310264d90b75af2e1cbb11f27816122fd6162b4a15f63293f301d4155cc0b639b4f2daa4811419ee7594b"),
+      (24, gridHex% "ec822ca40aba2308d1842aeb3ed2a8bd0680fad1ee057fc030556673f3c80fa05d1c32162c0fa8095015724063ccf54142c9d597ced6"),
+      (24, gridHex% "9590d50afe3386d3e22f4bd26a604bd6343109f23241f0f787ebcd85cc0d43087c07760a58dfbd88c43906275c638fefc83ee7c05428")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_48 : Covered 102760454 119537670 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "863d18b84035df6b182e554a8531af0cb0919f0fdc93ab2bf0834207694c9f619e6011f91f4b7ef9a7d6b496c03c33acedd237ec37e6"),
+      (25, gridHex% "27f39040299eb4ab5e8d2f0264cd15c877b28ed033d8c47895ae8b80ec7f87e2fb384d3c247e524047018e25343087beb4a2579009f05f17"),
+      (24, gridHex% "6b9b1acf635ce6528e1a503e55e29bb4b44a498958ac72edcd8361ee4480589abedbc418e78198f28e8dce7f8ba44fb9793e5db42d61"),
+      (24, gridHex% "869493ba82478de386f37eadea3753ed9f6ea8ff8608d448691fd8247f81d4efe63720b4bffdc712de12da4bc19a2516a46aff2932ed"),
+      (24, gridHex% "1fa2d1829bf232f241f6942b3142dfae4702515fbf47493bf95513faffc32a974c103cafebab3a35cd20cf56651e2523cbb4dd4289a1"),
+      (24, gridHex% "f337e16f2c4d574009a9722ef6db885c21e881af045621336c86f0f44d8bb5a8f1aeb5e369db7305fc83fbd06d621e3664c1ab6ce1ef"),
+      (24, gridHex% "8f358daf35e80121104b6e84ea439d2c8ddd03ac47731863fb0aed8c3d99c4407a83b7c4e782b8fea0acc56ca37c5cb501fc1204f7c"),
+      (25, gridHex% "28ed024528916084ed612164b678f0e57b76a933e97bb5026d4470574edd6fe5aab4f6660e8decc1997878e73ac4c9296d0add5492634643f")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_56 : Covered 119537670 136314886 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "246160ccb050600d51253a019f0f2d2213345712aba0275ba813aed7c2f378e6d01ba6e53befc4d78f64ac6c4c6341db3cac8fb5a4fd"),
+      (24, gridHex% "702757af349711d2e81509e04e60c78ce69fb31c211d357a98a8bfd3f5b3054f74de10238ef986d55cb64eea759c387289d94c9a9ef1"),
+      (24, gridHex% "adc2c6f51fe5ecdc39ca00c1bc364ba0a734593462caac2a429067b23e2101f3db37a5ea366d2530e91a69626f62eab64689bbb533fe"),
+      (24, gridHex% "d603f9f6233b3a99cfb90841f5af26c06c82a4c6eafc469add292811c6fc064149cc2d883427f7394104840fa0691712eb0e9c7b980b"),
+      (24, gridHex% "83d0d33bb955e2851777cea8f5b15f314e19a938f9abe21dd3bcdf8970ab680da30028476e575811662024ef22e1ce0a77c2047507c7"),
+      (24, gridHex% "30b1fbb309ec4d232e2a7b3f565d85104d382ff42fd82487a6065fce34dcbeb7a999dd605659a0260269a6f79f422d2046156fd465a9"),
+      (24, gridHex% "12e6b01f1e3b9c1caf7c62610dd24f12351068020c2602b94a2f8bbba91c14a03650505f8e4252b4da9d550342b1b85ed9c2726d7bbd"),
+      (24, gridHex% "d527a4288615772046c4cc64279b8ac15c12054c90fa1c50cd0e2d4d37da0aecedfcd7b1adccdcf3b46a9cf9f6d94666822839ab8a5a")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+private theorem p0_64 : Covered 136314886 138412038 :=
+  rows_sound (w := 1048576) table basis
+    [(24, gridHex% "76ce67faec252fbf020c333dbd0bb81bd3a8ba5066266dd921b94bf058e98fe21783139fdfb6f54d07aed45f290783794d11c12c1a91")]
+    (by decide) (by decide) (by decide) (by decide) (by decide +kernel)
+
+theorem shard0 : Covered 2097158 138412038 :=
+  (Covered.join (Covered.join (Covered.join p0_0 p0_8) (Covered.join p0_16 p0_24)) (Covered.join (Covered.join p0_32 p0_40) (Covered.join p0_48 (Covered.join p0_56 p0_64))))
+
+
+end SmallGoldbach.Grid.MiniRows
