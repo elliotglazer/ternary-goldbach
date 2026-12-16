@@ -1,0 +1,35 @@
+name = "GoldbachERH"
+version = "0.1.0"
+defaultTargets = ["GoldbachSolution"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "OAI"
+
+[[lean_lib]]
+name = "GoldbachOpenAI"
+
+[[lean_lib]]
+name = "GoldbachProof"
+roots = ["CompletedGoldbach"]
+globs = ["AdmissibleWave", "ArcMeasure", "ArcTranslation", "ArcsGeometry", "ArcsTotient", "BadPrimes", "CharacterComparison", "CharacterFormula", "Coefficient", "CompletedGoldbach", "ComplexRate", "CriticalGamma", "Energy", "FourierEnergy", "FromGRH", "FullWaveComparison", "GapGaussian", "GapLeak", "GapPowerCount", "GapPowers", "GapVertical", "GoldbachOrderAndLogDeriv", "GoldbachVersionAliases", "GoldbachZetaConj", "GridBlocks", "GridBridge", "GridHex", "GridModulus", "GridRow", "GridSieve", "GridWheel", "LaplaceCube", "LeftIntegral", "LeftWeight", "MiniGoldbachOne", "MiniRowsBasis", "MiniRowsShard0", "MiniRowsShard1", "MiniRowsShard2", "MiniRowsShard3", "MiniRowsSource", "Moment", "OneGap", "OneGapFormula", "OneGapFourier", "PatchedModel", "PoissonCompleted", "PoissonContour", "PoissonCount", "PoissonEstimate", "PoissonGamma", "PoissonHeights", "PoissonReal", "PoissonShift", "PoissonSlope", "PoissonSquares", "PoissonZeros", "PrincipalFormula", "PrincipalMajor", "PrincipalTail", "PrincipalTransform", "PrincipalWave", "Ramanujan", "RationalArcs", "RegularizedMellin", "RegularizedWave", "SharpArcs", "SharpAtoms", "SharpCharacter", "SharpContour", "SharpCutoff", "SharpEnergy", "SharpFourier", "SharpGeometry", "SharpIntegral", "SharpIntegration", "SharpMass", "SharpModel", "SharpMoment", "SharpNumerics", "SharpPrincipal", "SharpScalar", "SharpSeparation", "SharpWave", "SharpWaveAt", "SingularBase", "SingularWindow", "TernaryGoldbach.CircleMethod", "TernaryGoldbach.Explicit.Datum", "TernaryGoldbach.Explicit.Digamma", "TernaryGoldbach.Explicit.ExplicitBoundGen", "TernaryGoldbach.Explicit.ExplicitCore", "TernaryGoldbach.Explicit.ExplicitFormula", "TernaryGoldbach.Explicit.GMellin", "TernaryGoldbach.Explicit.GammaBounds", "TernaryGoldbach.Explicit.LGrowth", "TernaryGoldbach.Explicit.LGrowthLeft", "TernaryGoldbach.Explicit.LGrowthPoly", "TernaryGoldbach.Explicit.Landau", "TernaryGoldbach.Explicit.LogDerivL", "TernaryGoldbach.Explicit.LogNumerics", "TernaryGoldbach.Explicit.MellinRotate", "TernaryGoldbach.Explicit.RectResidue", "TernaryGoldbach.Explicit.RectResidue2", "TernaryGoldbach.Explicit.Xi", "TernaryGoldbach.Explicit.XiPartial", "TernaryGoldbach.Explicit.ZeroCount", "TernaryGoldbach.Explicit.ZeroFree", "TernaryGoldbach.Explicit.ZeroSumBound", "TernaryGoldbach.Explicit.ZeroSumGen", "TernaryGoldbach.Explicit.ZeroSums", "TernaryGoldbach.Explicit.ZetaDatum", "TernaryGoldbach.Explicit.ZetaExplicit", "TernaryGoldbach.Explicit.ZetaGrowth", "TernaryGoldbach.Explicit.ZetaPoly", "TernaryGoldbach.Helfgott.NonPrime", "TernaryGoldbach.MinorArcs.Bombieri", "TernaryGoldbach.MinorArcs.Montgomery", "TernaryGoldbach.Prelim.GaussInduced", "TernaryGoldbach.Statement", "TrivialZero", "TwistedWeights", "UniformCharacter", "UniformComplex", "UniformPrincipal", "UniformResidues", "UniformScalar", "WaveSharpGamma", "WaveSharpReal", "ZeroWindow", "ZetaCount"]
+
+[lean_lib.leanOptions]
+autoImplicit = true
+
+[[lean_lib]]
+name = "GoldbachChallenge"
+roots = ["GoldbachChallenge"]
+globs = ["GoldbachChallenge"]
+
+[[lean_lib]]
+name = "GoldbachSolution"
+roots = ["GoldbachSolution"]
+globs = ["GoldbachSolution"]

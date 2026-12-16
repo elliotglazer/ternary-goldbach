@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
 version: "v0.4"
 
 project:
@@ -7,55 +7,87 @@ project:
   responsible_maintainers: [Elliot Glazer]
   license: Apache-2.0
   description: >-
-    Every odd natural number greater than five is the sum of three primes.
-    This project closes Charlie Reams’s formalization of Harald Helfgott’s
-    theorem using a kernel-checked finite prefix, analytic bounds and
-    Levent Alpöge’s compiled RH and primitive Dirichlet GRH theorems.
-
-sources:
-  - title: The ternary Goldbach problem
-    authors: [Harald Andrés Helfgott]
-    type: book
-    id: https://arxiv.org/abs/1501.05438
-    relationship: formalizes
-
-related_formalizations:
-  - id: https://github.com/calr3/ternary-goldbach/tree/23b2d68ca344203d4384e0aff7affa4ec034bef9
-    relationship: builds-on
-    note: Charlie Reams’s formalization supplies the analytic Goldbach argument.
-  - id: https://math.mit.edu/~drew/grh/
-    relationship: builds-on
-    note: >-
-      The final application uses riemannHypothesis and LFunction_eq_zero_re_of_isPrimitive
-      from Alpöge’s compiled release. This repository records the import and an independent
-      verification reference. Its local build reused the compiled GRH objects.
+    Every odd natural number greater than five is a sum of three primes,
+    with repetition allowed. A uniform Fourier estimate handles large
+    inputs. An explicit prime interval bound and a verified binary
+    computation cover the rest. The proof discharges RH and primitive
+    Dirichlet GRH using OpenAI's Lean theorems, with the required sources
+    included in the project.
 
 classification:
   arxiv: [math.NT]
   msc2020: ["11P32", "11N05"]
 
+sources:
+  - title: The ternary Goldbach conjecture is true
+    authors: [Harald Andrés Helfgott]
+    type: article
+    id: https://arxiv.org/abs/1312.7748
+    relationship: independently-proves
+    note: >-
+      This is the theorem proved here. The Lean argument uses a different
+      reduction to analytic estimates and a different finite calculation.
+  - title: The ternary Goldbach problem
+    authors: [Harald Andrés Helfgott]
+    type: book
+    id: https://arxiv.org/abs/1501.05438
+    relationship: adapts
+    note: Circle method background and the basis for the earlier Lean development by Charlie Reams.
+  - title: On Vinogradov's Constant in Goldbach's Ternary Problem
+    authors: [Dmitrii Zinoviev]
+    type: article
+    id: https://doi.org/10.1006/jnth.1997.2141
+    relationship: background
+    note: Earlier explicit large-number estimate assuming GRH.
+  - title: A complete Vinogradov 3-primes theorem under the Riemann hypothesis
+    authors: [Jean-Marc Deshouillers, Gove Effinger, Herman te Riele, Dmitrii Zinoviev]
+    type: article
+    id: https://doi.org/10.1090/S1079-6762-97-00031-0
+    relationship: background
+    note: The full conditional result under GRH.
+
+related_formalizations:
+  - id: https://github.com/calr3/ternary-goldbach/tree/23b2d68ca344203d4384e0aff7affa4ec034bef9
+    relationship: builds-on
+    note: Charlie Reams's Lean development of ternary Goldbach supplies parts of the analytic framework.
+  - id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+    relationship: builds-on
+    note: OpenAI's proofs of RH and GRH for primitive Dirichlet characters.
+  - id: https://github.com/markprizmic1-source/artin-lean/tree/2d3fe54851211576235cba6c82e85b45a2ba8dda/OAI
+    relationship: builds-on
+    note: The required OpenAI files are included unchanged from Mark Vladimir Prizmic's Lean 4.36 port.
+  - id: https://github.com/elliotglazer/ternary-goldbach/tree/3ca2fcf7e3dd1897ff242d8e482aa7f82abe263b
+    relationship: supersedes
+    note: Previous proof package with a different GRH implementation and a much larger finite calculation.
+
 status:
   scope: >-
-    Closed theorem on Lean 4.33.1. The project checked binary Goldbach
-    through 564386325504, extended the finite range through 2 × 10^19, and
-    combined 223 analytic intervals with an infinite-tail estimate.
+    The closed theorem holds for all odd natural numbers greater than five.
+    The two ranges overlap at 132000000000000. Both use hypotheses proved
+    from source in the same project on Lean 4.36.0.
   main_results:
-    - declaration: CompletedGoldbach.ternary_goldbach
-      file: proof/CompletedGoldbach.lean
+    - declaration: PalomarTernaryGoldbach.ternary_goldbach
+      file: GoldbachSolution.lean
+      comparator_config: comparator.json
       sorry_count: 0
       axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
 
 automation:
   methods:
     - method: agent
-      models: [ChatGPT 6.2 Astra]
+      models: [GPT-6]
       framework: Codex
-      prompting_notes: Elliot Glazer directed the proof integration and computational checks.
+      prompting_notes: >-
+        Elliot Glazer directed the project. Agents worked on the Fourier
+        estimates, the finite proof, the OpenAI theorem interface, proof
+        integration and verification. The research notes describe the
+        changes from the earlier formalization and credit the upstream work.
 
 review:
   status: self-assessed
   notes: >-
-    Lean’s kernel accepted the closed application. The saved declaration’s
-    type, proof inputs, checksum and transitive axiom list are recorded in
-    proof/evidence/CompletedGoldbach-receipt.json and
-    proof/evidence/CompletedGoldbach-metadata.log.
+    The declaration in GoldbachSolution.lean is closed. The deliberate
+    placeholder in GoldbachChallenge.lean is confined to the separate
+    challenge target. The README gives instructions for reproducing
+    the build and inspecting the axioms.
